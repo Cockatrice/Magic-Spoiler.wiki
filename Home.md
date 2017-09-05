@@ -2,3 +2,6 @@ Welcome to the Magic-Spoiler wiki!
 
 Roundup (and discussion) to Wizards spoiler policy, including usual schedule:
 http://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/723583-disscussion-about-wotcs-spoiler-policy-thread?comment=3
+
+Particular schedules per set in detail with dates:
+http://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/673776-schedule-of-upcoming-releases-and-spoiler-seasons
