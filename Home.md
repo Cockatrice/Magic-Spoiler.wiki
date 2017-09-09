@@ -5,3 +5,4 @@ http://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/723583-diss
 
 Particular schedules per set in detail with dates:
 http://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/673776-schedule-of-upcoming-releases-and-spoiler-seasons
+Also on the sidebar here: https://www.reddit.com/r/magicTCG/
