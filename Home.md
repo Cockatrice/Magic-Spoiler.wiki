@@ -10,4 +10,4 @@ http://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/673776-sche
 
 - Official dates for next sets from wizards: https://magic.wizards.com/en/products/coming-soon
 
-- Scryfall Changelog: https://scryfall.com/changelog
+- Scryfall changelog: https://scryfall.com/changelog
